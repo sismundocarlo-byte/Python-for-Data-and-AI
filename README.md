@@ -1,17 +1,69 @@
-# Python for Data and AI
+## 🌟 Featured Capstone Project
 
-Welcome to my GitHub repository for my Python for Data and AI Bootcamp.
+### 🏆 Second Look – Home Credit Risk Analysis
 
-## About
+**My Python for Data and AI Bootcamp Capstone Project**
 
-This repository contains my learning journals, assignments, coding exercises, and projects throughout the bootcamp. Python batch 3 at uplift code camp
+Second Look is a machine learning capstone project focused on credit risk assessment using the Home Credit dataset.
 
-## Learning Journals
+This project brings together the technical knowledge and practical skills I developed throughout my Python for Data and AI training, applying the complete data science workflow to a real-world business problem.
 
-- [Journal Entry 1](Journal-Entry-1.md)
-- [Journal Entry 2](Journal-Entry-2)
+The goal is to explore how machine learning can help assess loan applicants' creditworthiness, identify potential repayment risks, and support more informed lending decisions.
 
-## Assignments
-- [Milestone 1 - Project Deadline](Project_Dead_Line/)
-  
-- [Milestone 2 - Data Handling Cleaning](./Milestone%202/)
+**Key Areas of Application:**
+
+- **Data Handling & Cleaning:** Preparing, transforming, and managing datasets for analysis.
+- **Exploratory Data Analysis:** Investigating patterns, distributions, relationships, and potential risk indicators.
+- **Data Visualization:** Communicating findings and identifying meaningful trends.
+- **Feature Engineering:** Preparing relevant variables to improve predictive modeling.
+- **Machine Learning:** Developing predictive models using LightGBM.
+- **Model Evaluation:** Assessing model performance using ROC-AUC and other evaluation techniques.
+- **Model Explainability:** Applying SHAP to understand feature contributions and model predictions.
+
+**Technologies & Tools:**
+
+Python | Pandas | NumPy | Matplotlib | Seaborn | Scikit-learn | LightGBM | SHAP | Jupyter Notebook
+
+**Project Repository:**
+
+[Explore Second Look – Capstone Project](./secondlook/)
+
+---
+
+## 📂 Other Projects
+
+### 🤖 Machine Learning
+
+#### Machine Learning Group Project – Milestone 3
+
+A collaborative machine learning project completed during my Data and AI training.
+
+**Technologies:** Python | Machine Learning
+
+[View Project](./milestone-3-machine-learning-group-1/)
+
+#### Milestone 4 – Machine Learning Project
+
+Additional project work demonstrating the application of programming, data analysis, and machine learning techniques.
+
+**Technologies:** Python | Data Science | Machine Learning
+
+[View Project](./Milestone_4/)
+
+---
+
+### 📊 Data Analytics & Visualization
+
+#### Tableau Dashboards
+
+**Superstore Sales Dashboard**
+
+Interactive dashboard exploring sales performance and business metrics.
+
+[View Dashboard](https://public.tableau.com/app/profile/carlo.sismundo/viz/Book1_17899669565310/Dashboard1)
+
+**Superstore Profit Performance Dashboard**
+
+Dashboard focused on analyzing profit performance and identifying business trends.
+
+[View Dashboard](https://public.tableau.com/app/profile/carlo.sismundo/viz/ProfitPerformanceDashboardSuperstore/ProfirDashboard?publish=yes)
