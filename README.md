@@ -1,69 +1,96 @@
-## 🌟 Featured Capstone Project
+# Carlo Sismundo
+### Electrical Engineer → Data & AI
 
-### 🏆 Second Look – Home Credit Risk Analysis
+**Python | SQL | Data Analytics | Machine Learning | Data Visualization**
 
-**My Python for Data and AI Bootcamp Capstone Project**
+Electrical Engineer with 5 years of professional experience in industrial operations, automation, and technical project execution. Now combining engineering expertise with Python, data analytics, and machine learning to solve real-world business and technical problems.
 
-Second Look is a machine learning capstone project focused on credit risk assessment using the Home Credit dataset.
+**I turn data into insights and insights into actionable solutions.**
 
-This project brings together the technical knowledge and practical skills I developed throughout my Python for Data and AI training, applying the complete data science workflow to a real-world business problem.
+[LinkedIn](https://www.linkedin.com/in/carlo-sismundo-234b0a207/) · [Tableau Public](https://public.tableau.com/app/profile/carlo.sismundo) · [GitHub](https://github.com/sismundocarlo-byte)
 
-The goal is to explore how machine learning can help assess loan applicants' creditworthiness, identify potential repayment risks, and support more informed lending decisions.
+---
 
-**Key Areas of Application:**
+## 🚀 Featured Project
 
-- **Data Handling & Cleaning:** Preparing, transforming, and managing datasets for analysis.
-- **Exploratory Data Analysis:** Investigating patterns, distributions, relationships, and potential risk indicators.
-- **Data Visualization:** Communicating findings and identifying meaningful trends.
-- **Feature Engineering:** Preparing relevant variables to improve predictive modeling.
-- **Machine Learning:** Developing predictive models using LightGBM.
-- **Model Evaluation:** Assessing model performance using ROC-AUC and other evaluation techniques.
-- **Model Explainability:** Applying SHAP to understand feature contributions and model predictions.
+### 🏆 Second Look | Home Credit Risk Analysis
+**End-to-End Machine Learning Capstone Project**
 
-**Technologies & Tools:**
+My flagship project, bringing together the technical skills developed throughout my Python for Data and AI training.
 
-Python | Pandas | NumPy | Matplotlib | Seaborn | Scikit-learn | LightGBM | SHAP | Jupyter Notebook
+Applied data analysis and machine learning to a credit risk assessment problem, exploring predictive modeling, model performance, and explainable AI.
 
-**Project Repository:**
+**What I applied:**
+- Data Cleaning & Exploratory Data Analysis
+- Feature Engineering & Data Preprocessing
+- Predictive Modeling with LightGBM
+- Model Evaluation using ROC-AUC
+- Model Explainability with SHAP
 
-[Explore Second Look – Capstone Project](./secondlook/)
+**Tech Stack:** `Python` `Pandas` `NumPy` `Scikit-learn` `LightGBM` `SHAP`
+
+➡️ **[Explore Second Look – Capstone Project](./secondlook/)**
 
 ---
 
 ## 📂 Other Projects
 
-### 🤖 Machine Learning
-
-#### Machine Learning Group Project – Milestone 3
-
-A collaborative machine learning project completed during my Data and AI training.
-
-**Technologies:** Python | Machine Learning
-
-[View Project](./milestone-3-machine-learning-group-1/)
-
-#### Milestone 4 – Machine Learning Project
-
-Additional project work demonstrating the application of programming, data analysis, and machine learning techniques.
-
-**Technologies:** Python | Data Science | Machine Learning
-
-[View Project](./Milestone_4/)
+| Project | Focus | Link |
+|---|---|---|
+| Machine Learning Group Project | Collaborative Machine Learning | [View](./milestone-3-machine-learning-group-1/) |
+| Milestone 4 | Data & Machine Learning | [View](./Milestone_4/) |
+| Superstore Sales Dashboard | Tableau & Business Analytics | [View Dashboard](https://public.tableau.com/app/profile/carlo.sismundo/viz/Book1_17899669565310/Dashboard1) |
+| Profit Performance Dashboard | Data Visualization & Business Insights | [View Dashboard](https://public.tableau.com/app/profile/carlo.sismundo/viz/ProfitPerformanceDashboardSuperstore/ProfirDashboard?publish=yes) |
 
 ---
 
-### 📊 Data Analytics & Visualization
+## 🛠️ Technical Skills
 
-#### Tableau Dashboards
+| Category | Technologies |
+|---|---|
+| Programming | Python, SQL |
+| Data Analysis | Pandas, NumPy, EDA, Data Cleaning |
+| Visualization | Tableau, Matplotlib, Seaborn |
+| Machine Learning | Scikit-learn, LightGBM, SHAP |
+| Tools | Git, GitHub, Jupyter Notebook, VS Code, DBeaver, SQLite |
 
-**Superstore Sales Dashboard**
+---
 
-Interactive dashboard exploring sales performance and business metrics.
+## 💼 Professional Background
 
-[View Dashboard](https://public.tableau.com/app/profile/carlo.sismundo/viz/Book1_17899669565310/Dashboard1)
+**5 Years of Electrical Engineering Experience**
 
-**Superstore Profit Performance Dashboard**
+- Industrial Automation & PLC Systems
+- Engineering Project Coordination
+- Plant Maintenance & Troubleshooting
+- Technical Documentation & Reporting
+- Operational Process Improvement
 
-Dashboard focused on analyzing profit performance and identifying business trends.
+I bring practical industry experience, analytical thinking, and technical problem-solving into the field of Data and AI.
 
-[View Dashboard](https://public.tableau.com/app/profile/carlo.sismundo/viz/ProfitPerformanceDashboardSuperstore/ProfirDashboard?publish=yes)
+---
+
+## 🎓 Learning Journey
+
+**Python for Data and AI – Uplift Code Camp, Batch 3**
+
+A record of my technical development, assignments, and hands-on learning.
+
+- [Milestone 1 – Project Deadline](./Project_Dead_Line/)
+- [Milestone 2 – Data Handling & Cleaning](./Milestone%202/)
+- [Milestone 3 – Machine Learning](./milestone-3-machine-learning-group-1/)
+- [Milestone 4 – Machine Learning Project](./Milestone_4/)
+
+**Learning Journals**
+- [Journal Entry 1](./Journal-Entry-1.md)
+- [Journal Entry 2](./Journal-Entry-2/)
+
+---
+
+## 📫 Let's Connect
+
+- **LinkedIn:** [Carlo Sismundo](https://www.linkedin.com/in/carlo-sismundo-234b0a207/)
+- **GitHub:** [sismundocarlo-byte](https://github.com/sismundocarlo-byte)
+- **Tableau:** [My Dashboards](https://public.tableau.com/app/profile/carlo.sismundo)
+
+*Building, learning, and applying data-driven solutions to real-world problems.*
